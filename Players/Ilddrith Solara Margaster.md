@@ -49,3 +49,7 @@ The Margaster name opens doors in Waterdeep, but it also paints a target. Ilddri
 ### Flaw
 
 Ilddrith was the golden child of a powerful noble family, singled out and celebrated from the time she could cast a spell. She knows she is exceptional — her tutors told her so, her grandmother showed her so, and her fire has never once let her down. It is genuinely difficult for her to entertain the possibility that someone might be smarter, stronger, or more dangerous than she is. The grandmother already proved her wrong once. Ilddrith has not yet learned the right lesson from that.
+
+
+> [!example]- Festtøj
+> ![[Images/Tokens/Ilddrith (party).png|320]]

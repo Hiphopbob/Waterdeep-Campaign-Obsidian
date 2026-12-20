@@ -4,3 +4,6 @@ Gav os vores første opgave. At finde hans ven [[Floon Blagmaar]], som var forsv
 
 
 ![[Pasted image 20260321134352.png]]
+
+> [!example]- Token
+> ![[Images/Tokens/Volothamp Geddarm.png|320]]

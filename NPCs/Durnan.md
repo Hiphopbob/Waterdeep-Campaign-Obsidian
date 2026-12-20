@@ -3,3 +3,6 @@ Normalt står han i baren og hjælper til med at drive kroen, men som heltene ba
 
 
 ![[Pasted image 20260321132317.png]]
+
+> [!example]- Token
+> ![[Images/Tokens/Durnan.png|320]]

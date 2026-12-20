@@ -1,3 +1,5 @@
+![[Images/Tokens/Renaer Neverember.png|320]]
+
 Rødhåret menneske og ven af [[Floon Blagmaar]]. 
 Søn af tidligere open lord [[Dagult Neverember]], som flygtede fra byen fordi han var i bad standing.
 

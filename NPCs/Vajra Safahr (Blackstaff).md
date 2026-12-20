@@ -1,3 +1,5 @@
+![[Images/Tokens/Vajra Safahr.png|320]]
+
 Archmage of waterdeep
 Ejer/bor i Blackstaff Tower
 
