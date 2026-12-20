@@ -1,3 +1,7 @@
+![[Images/Sszariel Thongolir.png|360]]
+
+Sszariel blev ikke født ind i House Thongolir, men han blev opfostret som en af deres egne.
+
 For mange år siden vendte et Thongolir-skib hjem fra en fjern handelsrejse med mere end silke og regnskabsbøger. Blandt lasten fandt man et lille, uudklækket æg, opdaget i lastrummet efter en stormfuld overfart. Om det var blevet taget ombord med vilje eller ved et uheld, blev aldrig talt om offentligt. Det eneste, der betød noget, var dette: Da ægget klækkede, erklærede husets overhoved den nyudklækkede for et barn af Thongolir.
 
 Og således voksede Sszariel op blandt marmorsale, lakerede skriveborde og den sagte kradsen fra penne mod pergament.

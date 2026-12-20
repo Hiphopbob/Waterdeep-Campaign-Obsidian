@@ -1,3 +1,5 @@
+![[Images/Walter Dornier.png|360]]
+
 Not many people still exist that know of Walter’s early years. And fewer people still are even interested in looking into the background of a “mere butler”, even one that serves the noble Margaster family. 
 
 Even the Margasters only see a slightly aged elf, not worth their time or thought, as long as they are served adequately. If you decide to look very close you might spot the tiniest sign of a wrinkle or a single light gray hair. The only people showing him any additional attention is the current matriarch and her granddaughter, Miss [[Ilddrith Solara Margaster]]. 
