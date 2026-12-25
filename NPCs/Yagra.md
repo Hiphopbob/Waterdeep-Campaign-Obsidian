@@ -5,3 +5,5 @@ Det hele blev gjort mere kaotisk af en ubuden gæst under [[Dyp-prøven]], men d
 
 > [!example]- Token
 > ![[Images/Tokens/Yagra Stonefist.png|320]]
+
+Hun har en lille bevinget slange-tatovering (tegn på [[Zentarim]]s Black Network).

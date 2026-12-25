@@ -12,3 +12,7 @@ Blev kidnappet a [[Zentarim]] sammen med [[Floon Blagmaar]]. [[Xanathar]] kom og
 Vi fandt ham i en lagerbygn på [[Candle Lane]] hvor der var mange døde primært fra [[Zentarim]], en enkelt fra [[Xanathar]]. 
 
 Ilddrith og Ranaer kan lide hinanden (De har kysset)
+
+Han mangler en amulet, som lå ovenpå i [[Lagerbygningen i Candle Lane|lagerbygningen]].
+
+Ilddrith har bedt ham om at lægge et godt ord ind for betjenten Erics familie (se [[Ilddriths notes 2026-03-22 (3. Ches)]]).
