@@ -1,3 +1,8 @@
+---
+map: "0 Waterdeep Map"
+pin: 39.93, 69.54
+---
+
 Skib i havnen (Eyecatcher er det vigtige)
 
 

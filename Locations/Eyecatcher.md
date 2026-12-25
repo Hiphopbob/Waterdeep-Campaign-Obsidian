@@ -1,3 +1,8 @@
+---
+map: "0 Waterdeep Map"
+pin: 37.81, 71.64
+---
+
 Drow skib i havnen med krystal kuglen som drows har stjålet fra [[Zelifarn]] og hans mor [[Asphosis]] 
 
 
