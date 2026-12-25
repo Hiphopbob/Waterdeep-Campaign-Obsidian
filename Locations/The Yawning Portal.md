@@ -1,3 +1,8 @@
+---
+map: "0 Waterdeep Map"
+pin: 49.06, 61.61
+---
+
 [The Yawning Portal] er en af de mest berømte og berygtde kroer i [[Waterdeep]]. 
 Kroen befinder sig i Waterdeep's [[Castle Ward]].
 

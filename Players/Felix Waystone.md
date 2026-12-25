@@ -1,3 +1,7 @@
+---
+token: Felix
+---
+
 ![[Images/Felix Waystone.png|360]]
 
 ## Details

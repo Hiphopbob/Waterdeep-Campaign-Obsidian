@@ -1,3 +1,7 @@
+---
+token: Sszariel
+---
+
 ![[Images/Sszariel Thongolir.png|360]]
 
 Sszariel blev ikke født ind i House Thongolir, men han blev opfostret som en af deres egne.

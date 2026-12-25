@@ -1,3 +1,7 @@
+---
+token: Ilddrith
+---
+
 ![[Images/Ilddrith Solara Margaster.png|360]]
 
 # The Favored One

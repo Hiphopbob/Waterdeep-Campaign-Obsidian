@@ -1,3 +1,7 @@
+---
+token: Walter
+---
+
 ![[Images/Walter Dornier.png|360]]
 
 Not many people still exist that know of Walter’s early years. And fewer people still are even interested in looking into the background of a “mere butler”, even one that serves the noble Margaster family. 
